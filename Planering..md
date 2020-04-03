@@ -1,0 +1,1 @@
+Jag ska göra ett bilspel där man kör runt en kub och man får poäng för varje varv man kör runt en bana. Jag ska börja med att göra en bana man inte kan köra igenom och sen ska jag fixa ett poäng system.
