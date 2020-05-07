@@ -4,3 +4,5 @@ Idag har jag jobbat med att fixa så att man inte kan köra igenom ett objekt me
 Jag har lagt till en fil som ska bli en målijne. Jag har inte fått mållinjen att synas än. Ändrade även hur man rör sig med bollen genom att ändra så att när man släpper knappen så blir rörelsen 0.
 ## 2020-04-24
 Idag har jag försökt hitta varför man inte kan se mållinjen. Hittade varför men har inte fixat då jag inte vet ännu hur man ska göra de. Kom även på några ideer som man kan göra om man får mållinjen att funka som man vill.
+## 2020-05-07
+Idag har jag lagt till en boundingbox som gör att mitt program inte bara blir en vit ruta utan att den faktisk går att köra. Jag måste dock fixa så att jag kan flytta min sprite dit jag vill ha den. 
