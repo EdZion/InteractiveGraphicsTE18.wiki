@@ -5,4 +5,6 @@ Jag har lagt till en fil som ska bli en målijne. Jag har inte fått mållinjen 
 ## 2020-04-24
 Idag har jag försökt hitta varför man inte kan se mållinjen. Hittade varför men har inte fixat då jag inte vet ännu hur man ska göra de. Kom även på några ideer som man kan göra om man får mållinjen att funka som man vill.
 ## 2020-05-07
-Idag har jag lagt till en boundingbox som gör att mitt program inte bara blir en vit ruta utan att den faktisk går att köra. Jag måste dock fixa så att jag kan flytta min sprite dit jag vill ha den. 
+Idag har jag lagt till en boundingbox som gör att mitt program inte bara blir en vit ruta utan att den faktisk går att köra. Jag måste dock fixa så att jag kan flytta min sprite dit jag vill ha den. '
+## 2020-05-08
+Jag har ändrat färg på min paddel och även så har jag fixat så att mållinjen syns men jag måste fixa så att jag kan flytta på den.
