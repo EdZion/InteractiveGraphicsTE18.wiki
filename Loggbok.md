@@ -8,3 +8,5 @@ Idag har jag försökt hitta varför man inte kan se mållinjen. Hittade varför
 Idag har jag lagt till en boundingbox som gör att mitt program inte bara blir en vit ruta utan att den faktisk går att köra. Jag måste dock fixa så att jag kan flytta min sprite dit jag vill ha den. '
 ## 2020-05-08
 Jag har ändrat färg på min paddel och även så har jag fixat så att mållinjen syns men jag måste fixa så att jag kan flytta på den.
+## 2020-05-14
+Jag har fixat så att min Mållinje ligger på rätt plats. Har även ändrat så att man rör sig snabbare och ändrat färg på bilen till blå.
