@@ -11,3 +11,4 @@ Jag har ändrat färg på min paddel och även så har jag fixat så att mållin
 ## 2020-05-14
 Jag har fixat så att min Mållinje ligger på rätt plats. Har även ändrat så att man rör sig snabbare och ändrat färg på bilen till blå.
 ## 2020-05-15
+Har struktureat min kod och har även lagt in en post mortem i min wiki här på Git.
